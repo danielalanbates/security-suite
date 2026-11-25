@@ -123,4 +123,4 @@ INSTRUCTIONS:
 2. Paste into HackerOne submission form
 3. Click Submit!
 
-Your name (Daniel Bates) and email (help@batesai.org) will be on the submission automatically via your HackerOne account.
+Your name (Daniel Bates) and account email will be on the submission automatically via your HackerOne account.
